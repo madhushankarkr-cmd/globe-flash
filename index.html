@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GlobeFlash | Explore the World</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ===== Animated Background ===== -->
+<div class="bg-animation">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<header>
+  <div class="logo">🌍 GlobeFlash</div>
+
+  <nav id="nav-links">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#countries">Countries</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="nav-icons">
+    <input type="text" id="search" placeholder="Search country...">
+    <button id="themeToggle">🌙</button>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</header>
+
+
+<!-- ===== HERO SECTION ===== -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Explore the World Through Flashcards</h1>
+    <p>
+      Discover countries, cultures, currencies, capitals, passport rankings,
+      and famous places in a beautifully designed interactive experience.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#countries" class="btn primary">Start Exploring</a>
+      <a href="#about" class="btn secondary">Learn More</a>
+    </div>
+
+
+   
+  </div>
+</section>
+
+<!-- ===== COUNTRIES SECTION ===== -->
+<section id="countries" class="countries-page">
+  <div class="section-header">
+    <h2>🌎 Explore Countries</h2>
+    <p>Click on any country to flip and explore detailed information.</p>
+  </div>
+
+  <div class="countries-container">
+    <!-- Injected by JS -->
+  </div>
+</section>
+
+<!-- ===== ABOUT SECTION ===== -->
+<section id="about" class="about-page">
+  <div class="section-header">
+    <h2>About GlobeFlash</h2>
+    <p>Built to make global exploration simple, beautiful, and interactive.</p>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature-card">
+      <h4>Interactive Flashcards</h4>
+      <p>Flip cards to explore detailed country information.</p>
+    </div>
+
+    <div class="feature-card">
+      <h4>Search & Discover</h4>
+      <p>Instantly search any country from our global database.</p>
+    </div>
+
+    <div class="feature-card">
+      <h4>Dark & Light Mode</h4>
+      <p>Switch themes smoothly for the best experience.</p>
+    </div>
+
+    <div class="feature-card">
+      <h4>100+ Countries</h4>
+      <p>Comprehensive world coverage across all continents.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT SECTION ===== -->
+<section id="contact" class="contact-page">
+  <div class="section-header">
+    <h2>Contact Us</h2>
+    <p>Have suggestions or feedback? We'd love to hear from you.</p>
+  </div>
+
+  <form id="contactForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>© 2026 GlobeFlash | Designed for Global Explorers 🌍</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
